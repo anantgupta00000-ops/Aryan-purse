@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | ARYAN PURSE</title>
+    <meta name="description" content="Your shopping cart for ARYAN PURSE." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar container">
+            <a class="logo" href="index.html"><h2>ARYAN PURSE</h2></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="order.html">Order</a></li>
+            </ul>
+            <div class="nav-icons">
+                <a href="contact.html" aria-label="Contact us"><i class="ri-phone-line"></i></a>
+                <a href="order.html" aria-label="Place order"><i class="ri-shopping-bag-3-line"></i></a>
+                <a href="cart.html" class="cart-link" aria-label="Cart"><i class="ri-shopping-cart-line"></i><span class="cart-count">0</span></a>
+                <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero small-hero">
+            <div class="container">
+                <span class="eyebrow">Your Cart</span>
+                <h1>Review your selected products</h1>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container cart-grid">
+                <div class="cart-items" id="cartItems">
+                    <p>Loading cart...</p>
+                </div>
+                <aside class="info-card cart-summary">
+                    <h3>Order Summary</h3>
+                    <p><strong>Total Items:</strong> <span id="cartTotalCount">0</span></p>
+                    <p><strong>Subtotal:</strong> <span id="cartSubtotal">₹0</span></p>
+                    <p><strong>Tax (5%):</strong> <span id="cartTax">₹0</span></p>
+                    <p><strong>Shipping:</strong> <span id="cartShipping">₹0</span></p>
+                    <p><strong>Final Total:</strong> <span id="cartTotalAmount">₹0</span></p>
+                    <button class="btn btn-primary" id="checkoutButton">Checkout on WhatsApp</button>
+                    <button class="btn btn-secondary" id="clearCartButton">Clear Cart</button>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>ARYAN PURSE</h3>
+                <p>Luxury handbags and signature purse packs designed for premium styling, trusted quality, and secure order support.</p>
+                <p><strong>Policy:</strong> 12-piece packs only. No single-piece sale. No return / exchange.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="order.html">Order</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+918750889940">+91 87508 89940</a></li>
+                    <li><a href="https://wa.me/918750889940" target="_blank" rel="noopener">WhatsApp Order</a></li>
+                    <li><a href="mailto:orders@aryanpurse.in">orders@aryanpurse.in</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">© <span id="year"></span> ARYAN PURSE. All rights reserved.</div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
