@@ -2,7 +2,7 @@ from pathlib import Path
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, constr
+from pydantic import BaseModel, Field
 from typing import Dict, List, Optional
 from urllib.parse import quote_plus
 from uuid import uuid4
@@ -41,10 +41,10 @@ class UpdateCartRequest(BaseModel):
     quantity: int
 
 class OrderRequest(BaseModel):
-    name: constr(min_length=1)
-    phone: constr(min_length=1)
-    city: constr(min_length=1)
-    address: constr(min_length=1)
+    name: str = Field(min_length=1)
+    phone: str = Field(min_length=1)
+    city: str = Field(min_length=1)
+    address: str = Field(min_length=1)
     notes: Optional[str] = ""
     cart_id: Optional[str] = None
 
