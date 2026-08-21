@@ -49,12 +49,28 @@ class OrderRequest(BaseModel):
     cart_id: Optional[str] = None
 
 products: List[Product] = [
-    Product(id="elegant-handbag", name="Elegant Handbag", price=1999, price_display="₹1,999 / 12 pcs pack", image="WhatsApp Image 2026-08-05 at 4.34.40 PM.jpeg", description="Premium crafted handbag pack."),
-    Product(id="leather-purse", name="Leather Purse", price=1499, price_display="₹1,499 / 12 pcs pack", image="WhatsApp Image 2026-08-05 at 4.34.40 PM (1).jpeg", description="Stylish leather purse pack."),
-    Product(id="luxury-wallet", name="Luxury Wallet", price=999, price_display="₹999 / 12 pcs pack", image="WhatsApp Image 2026-08-05 at 4.34.40 PM (2).jpeg", description="Compact wallet pack."),
-    Product(id="designer-tote", name="Designer Tote", price=2499, price_display="₹2,499 / 12 pcs pack", image="WhatsApp Image 2026-08-05 at 4.34.41 PM.jpeg", description="Designer tote pack."),
-    Product(id="signature-clutch", name="Signature Clutch", price=1299, price_display="₹1,299 / 12 pcs pack", image="WhatsApp Image 2026-08-05 at 4.34.41 PM (1).jpeg", description="Elegant clutch pack."),
-    Product(id="city-sling", name="City Sling", price=1799, price_display="₹1,799 / 12 pcs pack", image="WhatsApp Image 2026-08-05 at 4.34.41 PM (2).jpeg", description="Compact city sling pack."),
+    Product(id="elegant-handbag", name="Elegant Handbag", price=300, price_display="₹300", image="WhatsApp Image 2026-08-05 at 4.34.40 PM.jpeg"),
+    Product(id="leather-purse", name="Leather Purse", price=300, price_display="₹300", image="WhatsApp Image 2026-08-05 at 4.34.40 PM (1).jpeg"),
+    Product(id="luxury-wallet", name="Luxury Wallet", price=420, price_display="₹420", image="WhatsApp Image 2026-08-05 at 4.34.40 PM (2).jpeg"),
+    Product(id="designer-tote", name="Designer Tote", price=420, price_display="₹420", image="WhatsApp Image 2026-08-05 at 4.34.41 PM.jpeg"),
+    Product(id="signature-clutch", name="Signature Clutch", price=480, price_display="₹480", image="WhatsApp Image 2026-08-05 at 4.34.41 PM (1).jpeg"),
+    Product(id="city-sling", name="City Sling", price=420, price_display="₹420", image="WhatsApp Image 2026-08-05 at 4.34.41 PM (2).jpeg"),
+    Product(id="velvet-mini-purse", name="Velvet Mini Purse", price=480, price_display="₹480", image="WhatsApp Image 2026-08-05 at 4.34.42 PM.jpeg"),
+    Product(id="premium-crossbody", name="Premium Crossbody", price=480, price_display="₹480", image="WhatsApp Image 2026-08-05 at 4.34.42 PM (1).jpeg"),
+    Product(id="modern-satchel", name="Modern Satchel", price=660, price_display="₹660", image="WhatsApp Image 2026-08-05 at 4.34.42 PM (2).jpeg"),
+    Product(id="bridal-evening-purse", name="Bridal Evening Purse", price=1920, price_display="₹1,920", image="WhatsApp Image 2026-08-10 at 4.08.10 PM.jpeg"),
+    Product(id="luxury-evening-clutch", name="Luxury Evening Clutch", price=170, price_display="₹170", image="WhatsApp Image 2026-08-10 at 4.08.10 PM (1).jpeg"),
+    Product(id="classic-diamond-purse", name="Classic Diamond Purse", price=180, price_display="₹180", image="WhatsApp Image 2026-08-10 at 4.08.11 PM (1).jpeg"),
+    Product(id="royal-mini-wallet", name="Royal Mini Wallet", price=1920, price_display="₹1,920", image="WhatsApp Image 2026-08-10 at 4.08.11 PM (2).jpeg"),
+    Product(id="glossy-party-purse", name="Glossy Party Purse", price=192, price_display="₹192", image="WhatsApp Image 2026-08-10 at 4.08.12 PM.jpeg"),
+    Product(id="fancy-office-tote", name="Fancy Office Tote", price=576, price_display="₹576", image="WhatsApp Image 2026-08-10 at 4.08.12 PM (1).jpeg"),
+    Product(id="trendy-tote", name="Trendy Tote", price=480, price_display="₹480", image="WhatsApp Image 2026-08-10 at 4.08.12 PM (2).jpeg"),
+    Product(id="golden-evening-purse", name="Golden Evening Purse", price=660, price_display="₹660", image="WhatsApp Image 2026-08-10 at 4.08.12 PM (3).jpeg"),
+    Product(id="hard-leather-purse", name="Hard Leather Purse", price=2160, price_display="₹2,160", image="WhatsApp Image 2026-08-10 at 4.08.13 PM.jpeg"),
+    Product(id="elegant-day-purse", name="Elegant Day Purse", price=168, price_display="₹168", image="WhatsApp Image 2026-08-10 at 4.08.13 PM (1).jpeg"),
+    Product(id="chic-carryall-purse", name="Chic Carryall Purse", price=180, price_display="₹180", image="WhatsApp Image 2026-08-10 at 4.08.14 PM.jpeg"),
+    Product(id="luxury-travel-purse", name="Luxury Travel Purse", price=480, price_display="₹480", image="WhatsApp Image 2026-08-10 at 4.08.14 PM (1).jpeg"),
+    Product(id="premium-party-purse", name="Premium Party Purse", price=480, price_display="₹480", image="WhatsApp Image 2026-08-10 at 4.08.14 PM (2).jpeg"),
 ]
 
 carts: Dict[str, Dict[str, int]] = {}

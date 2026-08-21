@@ -1,3 +1,4 @@
+.pack-size { display: inline-block; width: fit-content; color: var(--primary); background: #f7ebdb; border-radius: 999px; padding: 4px 10px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
 :root {
     --primary: #5a4634;
     --secondary: #d9b382;
@@ -605,4 +606,58 @@ header {
         width: 100%;
         text-align: center;
     }
+}
+
+.catalog-toolbar {
+    display: flex;
+    align-items: end;
+    gap: 16px;
+    margin-bottom: 28px;
+    padding: 18px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.catalog-toolbar label { display: grid; gap: 6px; font-weight: 600; flex: 1; }
+.catalog-toolbar input,
+.catalog-toolbar select { width: 100%; border: 1px solid var(--border); border-radius: 10px; padding: 11px 12px; font: inherit; background: var(--white); }
+.catalog-toolbar strong { color: var(--primary); white-space: nowrap; padding-bottom: 11px; }
+.cart-summary { position: sticky; top: 110px; }
+.cart-summary p { display: flex; justify-content: space-between; gap: 16px; margin: 12px 0; }
+.grand-total { font-size: 1.15rem; border-top: 1px solid var(--border); padding-top: 16px; }
+.progress-label { display: grid; gap: 6px; margin: 18px 0 10px; }
+.progress-label span { color: var(--text-light); font-size: .9rem; }
+.progress-track { height: 11px; background: #eee5db; border-radius: 20px; overflow: hidden; margin-bottom: 20px; }
+.progress-track div { height: 100%; width: 0; background: var(--primary); transition: width .3s ease; }
+.cart-summary button:disabled { opacity: .45; cursor: not-allowed; }
+.empty-cart { text-align: center; padding: 48px 20px; background: var(--white); border-radius: 18px; box-shadow: var(--shadow); }
+.empty-cart .btn { margin-top: 18px; }
+.remove-button { border: 0; background: transparent; color: var(--primary); font-weight: 600; cursor: pointer; text-align: left; padding: 6px 0; }
+.form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.full-field { grid-column: 1 / -1; }
+.confirm-check { display: flex !important; grid-template-columns: auto 1fr; align-items: center; gap: 10px !important; margin: 8px 0; }
+.confirm-check input { width: 20px; height: 20px; accent-color: var(--primary); }
+.form-error { color: #a62d2d !important; background: #fff0f0; border: 1px solid #e6bcbc; padding: 12px; border-radius: 10px; }
+.confirmation { margin-top: 24px; border-left: 5px solid var(--primary); }
+.confirmation .btn { margin-top: 12px; }
+.toast { position: fixed; z-index: 1200; right: 22px; bottom: 22px; background: var(--primary); color: var(--white); padding: 13px 18px; border-radius: 10px; box-shadow: var(--shadow); transform: translateY(20px); opacity: 0; pointer-events: none; transition: .25s ease; }
+.toast.visible { transform: translateY(0); opacity: 1; }
+.empty-state { grid-column: 1 / -1; text-align: center; padding: 36px; }
+.section-tint { background: #f4eee6; }
+.faq { max-width: 820px; }
+.faq details { background: var(--white); border-bottom: 1px solid var(--border); padding: 18px 20px; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details p { color: var(--text-light); margin-top: 10px; }
+.cta-block { text-align: center; }
+.cta-block .hero-buttons { justify-content: center; }
+
+@media (max-width: 700px) {
+    .catalog-toolbar, .form-grid { display: grid; grid-template-columns: 1fr; }
+    .catalog-toolbar strong { padding-bottom: 0; }
+    .full-field { grid-column: auto; }
+    .cart-item { align-items: flex-start; }
+    .cart-item-image { width: 76px; height: 76px; }
+    .cart-summary { position: static; }
+    .toast { left: 18px; right: 18px; bottom: 18px; text-align: center; }
 }
